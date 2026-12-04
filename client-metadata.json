@@ -1,9 +1,10 @@
 {
   "client_id": "https://tracking.evaswardrobe.com/ripio-mcp-owned-client-20261204/client-metadata.json",
   "client_name": "Owned Ripio MCP Research Client A",
-  "client_uri": "https://github.com/yas4133/ripio-mcp-owned-client-20261204",
+  "client_uri": "https://tracking.evaswardrobe.com",
   "redirect_uris": [
-    "https://webhook.site/3b16d0dc-2e97-41df-90e9-10c0ac6d8ef8"
+    "http://localhost/callback",
+    "http://127.0.0.1/callback"
   ],
   "grant_types": [
     "authorization_code",
